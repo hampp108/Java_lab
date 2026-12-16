@@ -10,6 +10,6 @@ public class ques3doublylinkedlist{
         temp.next=n;
         return head;
     }
-} {
+} 
     
-}
+
